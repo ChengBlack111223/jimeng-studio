@@ -32,7 +32,7 @@
 **1. 克隆仓库**
 
 ```bash
-git clone https://github.com/<你的用户名>/jimeng-studio.git
+git clone https://github.com/ChengBlack111223/jimeng-studio.git
 cd jimeng-studio
 ```
 
