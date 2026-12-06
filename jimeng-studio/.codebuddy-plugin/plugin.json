@@ -1,0 +1,51 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "jimeng-studio",
+  "version": "1.0.0",
+  "description": "即梦 AI 生图与生视频，配套分镜与提示词工程技能包",
+  "author": {
+    "name": "jimeng-studio"
+  },
+  "license": "MIT",
+  "keywords": [
+    "jimeng",
+    "seedance",
+    "video-generation",
+    "image-generation",
+    "storyboard",
+    "prompt-engineering"
+  ],
+  "extensions": {
+    "ai.workbuddy": {
+      "schemaVersion": "1.0.0",
+      "display": {
+        "displayName": {
+          "zh": "即梦创作工坊",
+          "en": "Jimeng Studio"
+        },
+        "description": {
+          "zh": "连接即梦 AI 生成图片与视频，内置分镜设计、提示词工程与短剧制作技能",
+          "en": "Generate images and videos with Jimeng AI, with built-in storyboard, prompt engineering and short-drama skills"
+        }
+      },
+      "connectors": [
+        {
+          "id": "jimeng-studio.jimeng",
+          "name": "jimeng",
+          "displayName": {
+            "zh": "即梦",
+            "en": "Jimeng"
+          },
+          "description": {
+            "zh": "调用即梦 AI 生成图片与视频，消耗你账号自身的积分或会员权益",
+            "en": "Generate images and videos with Jimeng AI using your own account credits"
+          },
+          "provider": "jimeng",
+          "auth": {
+            "type": "token"
+          }
+        }
+      ]
+    }
+  }
+}

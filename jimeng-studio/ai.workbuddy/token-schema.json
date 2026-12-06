@@ -1,0 +1,18 @@
+{
+  "title": "连接即梦账号",
+  "title_en": "Connect Jimeng Account",
+  "description": "请填写你的即梦登录凭据（sessionid）。获取步骤：① 用浏览器登录 https://jimeng.jianying.com ② 按 F12 打开开发者工具 ③ 切到 Application（应用）标签 ④ 左侧展开 Cookies，选中 jimeng.jianying.com ⑤ 找到名为 sessionid 的条目，复制它的值。凭据只在本机加密保存，不会发送给第三方。",
+  "docUrl": "https://jimeng.jianying.com",
+  "docLabel": "打开即梦官网",
+  "fields": [
+    {
+      "key": "JIMENG_API_TOKEN",
+      "label": "即梦 sessionid",
+      "label_en": "Jimeng sessionid",
+      "type": "password",
+      "required": true,
+      "placeholder": "粘贴从浏览器 Cookie 中复制的 sessionid 值",
+      "description": "32 位左右的随机字符串，等同于账号登录态，请勿分享给他人。重新登录即梦后可能失效，届时需重新填写。"
+    }
+  ]
+}
