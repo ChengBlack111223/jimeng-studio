@@ -29,10 +29,15 @@
 
 ### 步骤
 
-**1. 克隆仓库**
+**1. 克隆仓库**（两个镜像任选，国内推荐 GitCode）
 
 ```bash
+# 国内镜像（GitCode，无需代理，速度快）
+git clone https://gitcode.com/ChengBlack111223/jimeng-studio.git
+
+# 国际镜像（GitHub）
 git clone https://github.com/ChengBlack111223/jimeng-studio.git
+
 cd jimeng-studio
 ```
 
